@@ -1,57 +1,68 @@
 {
-  "fetched_at": "2026-12-01T17:26:55.294139",
+  "fetched_at": "2026-12-02T14:43:25.536276",
   "channels": {
     "main": {
       "title": "Tanz Cartoon | طنزکارتون",
       "subscribers": "1420",
-      "views": "984465",
-      "videos": "143",
+      "views": "987036",
+      "videos": "145",
       "uploads_playlist_id": "UUcmlsZ28iDobJQ9LaN5akew"
     },
     "competitor_1": {
       "title": "Arabic house remix ",
-      "subscribers": "22500",
-      "views": "50793961",
-      "videos": "853",
+      "subscribers": "22600",
+      "views": "50916519",
+      "videos": "856",
       "uploads_playlist_id": "UUree1QaauCefJa5zKD4gmgg"
     },
     "competitor_2": {
       "title": "AIBebino",
       "subscribers": "6010",
-      "views": "2472398",
+      "views": "2472787",
       "videos": "81",
       "uploads_playlist_id": "UUKxAUtw_rbw3Ke7B_l3wbCw"
     },
     "competitor_3_id": {
       "title": "تلخ اما واقعی (Bitter But True)",
-      "subscribers": "4100",
-      "views": "2321106",
+      "subscribers": "4110",
+      "views": "2323672",
       "videos": "84",
       "uploads_playlist_id": "UU_woxD5GYiaCfxHyjiuUAHg"
     },
     "competitor_4": {
       "title": "Enam Khan",
       "subscribers": "28900",
-      "views": "41196558",
-      "videos": "675",
+      "views": "41278110",
+      "videos": "677",
       "uploads_playlist_id": "UUzl4kxJOo6Q1QOg5TZDYvYw"
     },
     "competitor_5": {
       "title": "Melody House MH AF",
       "subscribers": "14400",
-      "views": "1624674",
+      "views": "1636028",
       "videos": "73",
       "uploads_playlist_id": "UU5dUIxBQisZKgnQR2uTNtPw"
     }
   },
   "videos": [
     {
+      "video_id": "sYq9WMEA7k4",
+      "title": "دروغ های زن و شوهر افشا شد! 😂| دروغ هر دو فاش شد 😂| #shorts #mikikalafe444 #Erikeh",
+      "description": "#shorts #mikikalafe444 #Erikeh #comedy #funny #jokes #laugh #grandmother #tiefe #jokes #ytshorts #ytstudio #ytviral #ytviralvideo #youtubeshorts #youtube #youtubetrending #tranding #fps #fpy #worldcup #afghanistan #afghan #iran #tajikistan \n#طنز #شوخی #خنده #خنده_دار #کمدی #دزدی #مادرکلان #قابلی_پلو #وایرال #افغانستان #افغانی #ایران #ایرانی #تاجیکستان #تاجک",
+      "published_at": "2026-12-02T14:30:15Z",
+      "duration": "PT30S",
+      "views": "29",
+      "likes": null,
+      "comments": "0",
+      "transcript": "[transcript not available: \nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=sYq9WMEA7k4! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!]"
+    },
+    {
       "video_id": "U_oLj-gdBBE",
       "title": "وصیت نامه مادرکلان 🧾| قرضداری مادرکلان 💶🎫| #shorts #mikikalafe444 #Erikeh",
       "description": "وصیت نامه مادرکلان 🧾| قرضداری مادرکلان 💶🎫| \n#shorts #mikikalafe444 #Erikeh #comedy #funny #jokes #laugh #grandmother #tiefe #jokes #ytshorts #ytstudio #ytviral #ytviralvideo #youtubeshorts #youtube #youtubetrending #tranding #fps #fpy #worldcup #afghanistan #afghan #iran #tajikistan \n#طنز #شوخی #خنده #خنده_دار #کمدی #دزدی #مادرکلان #قابلی_پلو #وایرال #افغانستان #افغانی #ایران #ایرانی #تاجیکستان #تاجک",
       "published_at": "2026-12-01T14:40:28Z",
       "duration": "PT32S",
-      "views": "814",
+      "views": "1870",
       "likes": null,
       "comments": "3",
       "transcript": "[transcript not available: \nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=U_oLj-gdBBE! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!]"
@@ -62,7 +73,7 @@
       "description": "چادر مادرکلان خراب شد 🎫| چادر مادرکلان | \n#shorts #mikikalafe444 #Erikeh #comedy #funny #jokes #laugh #grandmother #tiefe #jokes #ytshorts #ytstudio #ytviral #ytviralvideo #youtubeshorts #youtube #youtubetrending #tranding #fps #fpy #worldcup #afghanistan #afghan #iran #tajikistan \n#طنز #شوخی #خنده #خنده_دار #کمدی #دزدی #مادرکلان #قابلی_پلو #وایرال #افغانستان #افغانی #ایران #ایرانی #تاجیکستان #تاجک",
       "published_at": "2026-11-30T14:30:02Z",
       "duration": "PT37S",
-      "views": "1534",
+      "views": "2015",
       "likes": null,
       "comments": "0",
       "transcript": "[transcript not available: \nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=qcU8soOnx9M! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!]"
@@ -73,8 +84,8 @@
       "description": "زبان مادری یا پدری🫰| بیچاره پدرها نه روز دارند نه زبان😱| #shorts #mrbeast #mrsanjaycomedy \n#shorts #hamo7051 #rizkihardhita #funny #comedy #jokes #ytshorts #ytviral #ytvideos #youtubeshorts #youtube #viral #tiktok #viralvideo #womanday #father #mother #nativelanguage \n#مادرکلان 😂 #نواسه #طنز_افغانی #کمدی_افغانی #ویدیو_خنده_دار #طنز_خانوادگی #خنده_دار 🤣 #AfghanComedy #AfghanTikTok #FunnyVideo #Comedy #ViralVideo #FYP #ForYou #TikTokAfghanistan #مادر #پدری #زبان_نوجوانان",
       "published_at": "2026-11-29T14:31:03Z",
       "duration": "PT25S",
-      "views": "2003",
-      "likes": "44",
+      "views": "2379",
+      "likes": "47",
       "comments": "5",
       "transcript": "[transcript not available: \nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=Az061cVyR18! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!]"
     },
@@ -84,7 +95,7 @@
       "description": "خون چوشیدن انسان 🫀| انسان در چنگال انسان 🫀|\n#shorts #sadra-msm0522 #innocentgamer #jokes #comedy #laugh #blood #humanity #wife \n#طنز #شوخی #خنده #جنگ #خنده_دار #مادرکلان #خون #انسانیت #خانم",
       "published_at": "2026-11-28T14:30:27Z",
       "duration": "PT26S",
-      "views": "2514",
+      "views": "2608",
       "likes": null,
       "comments": "0",
       "transcript": "[transcript not available: \nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=I9MYGQ6Z_ss! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!]"
@@ -95,7 +106,7 @@
       "description": "نشه یعنی غم دور کردند🍺| نشه کردم غم ها دو چند 🍺🤦| \n#shorts #mikikalafe444 #Erikeh #comedy #funny #jokes #laugh #grandmother #tiefe #jokes #ytshorts #ytstudio #ytviral #ytviralvideo #youtubeshorts #youtube #youtubetrending #tranding #fps #fpy #worldcup #afghanistan #afghan #iran #tajikistan #win #drunkman \n#طنز #شوخی #خنده #خنده_دار #کمدی #دزدی #مادرکلان #قابلی_پلو #وایرال #افغانستان #افغانی #ایران #ایرانی #تاجیکستان #تاجک #شراب #نشه",
       "published_at": "2026-11-27T14:30:14Z",
       "duration": "PT26S",
-      "views": "3410",
+      "views": "3415",
       "likes": null,
       "comments": "1",
       "transcript": "[transcript not available: \nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=3REMtyZC1Kc! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!]"
@@ -106,7 +117,7 @@
       "description": "پول یا نواسه 💶🤦| یک میلیون دالر یا نواسه 💶|\n#shorts #mikikalafe444 #Erikeh #comedy #funny #jokes #laugh #grandmother #tiefe #jokes #ytshorts #ytstudio #ytviral #ytviralvideo #youtubeshorts #youtube #youtubetrending #tranding #fps #fpy #worldcup #afghanistan #afghan #iran #tajikistan \n#طنز #شوخی #خنده #خنده_دار #کمدی #دزدی #مادرکلان #قابلی_پلو #وایرال #افغانستان #افغانی #ایران #ایرانی #تاجیکستان #تاجک",
       "published_at": "2026-11-26T14:30:20Z",
       "duration": "PT27S",
-      "views": "4230",
+      "views": "4241",
       "likes": null,
       "comments": "0",
       "transcript": "[transcript not available: \nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=BT_KuXtOPJY! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!]"
@@ -117,7 +128,7 @@
       "description": "نامزدی مادرکلان 💍| مادرکلان نامزد پیدا کرد💍| \n#shorts #hamo7051 #rizkihardhita #funny #comedy #jokes #ytshorts #ytviral #ytvideos #youtubeshorts #youtube #viral #tiktok #viralvideo \n#مادرکلان 😂 #نواسه #طنز_افغانی #کمدی_افغانی #ویدیو_خنده_دار #طنز_خانوادگی #خنده_دار 🤣 #AfghanComedy #AfghanTikTok #FunnyVideo #Comedy #ViralVideo #FYP #ForYou #TikTokAfghanistan",
       "published_at": "2026-11-25T14:32:59Z",
       "duration": "PT29S",
-      "views": "2460",
+      "views": "2464",
       "likes": null,
       "comments": "1",
       "transcript": "[transcript not available: \nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=M-5oKqEyVZM! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!]"
@@ -128,10 +139,21 @@
       "description": "محکمه عمومی بالای خانم نواسه 💃| محکمه صحرایی مادرکلان 🤼‍♀️ | \n#shorts #hamo7051 #rizkihardhita #funny #comedy #jokes #ytshorts #ytviral #ytvideos #youtubeshorts #youtube #viral #tiktok #viralvideo \n#مادرکلان 😂 #نواسه #طنز_افغانی #کمدی_افغانی #ویدیو_خنده_دار #طنز_خانوادگی #خنده_دار 🤣 #AfghanComedy #AfghanTikTok #FunnyVideo #Comedy #ViralVideo #FYP #ForYou #TikTokAfghanistan",
       "published_at": "2026-11-24T15:24:03Z",
       "duration": "PT29S",
-      "views": "2456",
+      "views": "2461",
       "likes": null,
       "comments": "0",
       "transcript": "[transcript not available: \nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=7fy4n3gKEeU! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!]"
+    },
+    {
+      "video_id": "iIh6BwhSF1k",
+      "title": "برادرم زن نمیگیرد 💃| مجردی یعنی دل بی غم 😱#shorts #mikikalafe444 #Erikeh",
+      "description": "برادرم زن نمیگیرد 💃| مجردی یعنی دل بی غم 😱\n#shorts #mikikalafe444 #Erikeh #comedy #funny #jokes #laugh #grandmother #tiefe #jokes #ytshorts #ytstudio #ytviral #ytviralvideo #youtubeshorts #youtube #youtubetrending #tranding #fps #fpy #worldcup #afghanistan #afghan #iran #tajikistan \n#طنز #شوخی #خنده #خنده_دار #کمدی #دزدی #مادرکلان #قابلی_پلو #وایرال #افغانستان #افغانی #ایران #ایرانی #تاجیکستان #تاجک",
+      "published_at": "2026-11-23T14:30:05Z",
+      "duration": "PT32S",
+      "views": "10539",
+      "likes": null,
+      "comments": "1",
+      "transcript": "[transcript not available: \nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=iIh6BwhSF1k! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!]"
     },
     {
       "video_id": "rZgbbzGn_fE",
@@ -139,7 +161,7 @@
       "description": "جنگ مادرکلان سر پکه🪭 | تعویز کردن نسترن 😱| \n#shorts #hamo7051 #rizkihardhita #funny #comedy #jokes #ytshorts #ytviral #ytvideos #youtubeshorts #youtube #viral #tiktok #viralvideo \n#مادرکلان 😂 #نواسه #طنز_افغانی #کمدی_افغانی #ویدیو_خنده_دار #طنز_خانوادگی #خنده_دار 🤣 #AfghanComedy #AfghanTikTok #FunnyVideo #Comedy #ViralVideo #FYP #ForYou #TikTokAfghanistan",
       "published_at": "2026-11-22T14:30:09Z",
       "duration": "PT33S",
-      "views": "9139",
+      "views": "9141",
       "likes": null,
       "comments": "0",
       "transcript": "[transcript not available: \nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=rZgbbzGn_fE! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!]"
@@ -150,7 +172,7 @@
       "description": "پنهان کاری در خانه 🫣| جاسوسی مادرکلان 🫣💃| \n#shorts #hosseintopia #dorsaa.arabian #comedy #funny #jokes #laugh #grandmother #tiefe #jokes #ytshorts #ytstudio #ytviral #ytviralvideo #youtubeshorts #youtube #youtubetrending #tranding #fps #fpy #worldcup #afghanistan #afghan #iran #tajikistan \n#طنز #شوخی #خنده #خنده_دار #کمدی #دزدی #مادرکلان #قابلی_پلو #وایرال #افغانستان #افغانی #ایران #ایرانی #تاجیکستان #تاجک",
       "published_at": "2026-11-21T14:33:25Z",
       "duration": "PT39S",
-      "views": "2056",
+      "views": "2058",
       "likes": null,
       "comments": "0",
       "transcript": "[transcript not available: \nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=03Qcp4_cY_s! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!]"
@@ -187,28 +209,6 @@
       "likes": null,
       "comments": "0",
       "transcript": "[transcript not available: \nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=yjLfEU-hJcA! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!]"
-    },
-    {
-      "video_id": "spHVOZ6XWHg",
-      "title": "بی برقی و غوغا مادرکلان 🔋🕯️| بی برقی کابل شروع شد🔋| #longvideo #Youtubekadeh #Azizrahmani_yt",
-      "description": "بی برقی و غوغا مادرکلان 🔋🕯️| بی برقی کابل شروع شد🔋| \n#longvideo #Youtubekadeh #Azizrahmani_yt #afghancomedy #daricomedy #afghanfamily #familycomedy #tanzcartoon #funny #comedy #jokes #power #ytvideos #ytviral #ytlongvideo #ytstudio #youtubelongvideo #youtube #longvideo #viral #viralvideo #pageforyou #pfypシ #tranding #growth #pagegrowth #election #طنز #طولانی #کمدی #جوک #شوخی #برقی #کابل #افغانستان #افغانی #ایران #ایرانی #ویدیو #وایرال",
-      "published_at": "2026-11-17T14:32:31Z",
-      "duration": "PT41S",
-      "views": "71",
-      "likes": null,
-      "comments": "0",
-      "transcript": "[transcript not available: \nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=spHVOZ6XWHg! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!]"
-    },
-    {
-      "video_id": "eTEhnAoZiwE",
-      "title": "خریداری بیجا 🛒| سودا خریداری غلط 🛒| #shorts #Arslwnyoutube #fatemehdelvari",
-      "description": "خریداری بیجا 🛒| سودا خریداری غلط 🛒| \n#shorts #Arslwnyoutube #fatemehdelvari #comedy #funny #jokes #laugh #grandmother #chips #spicy #shopping #ytshorts #ytstudio #ytviral #ytvideos #ytpfr #youtubeshorts #youtube #youtubecomedy #youtubetrending #youtubegrowth #youtubeviral #youtubevideo \n#afghanistan #afghan #iran #irainan #tajikistan \n#طنز #طنز_شوخ #شوخی #خنده #خنده_دار #کمدی #وایرال #ویدیو #شارت #افغانستان #افغانی #ایران #ایرانی #تاجیکستان #طنزکارتون #مادرکلان #طنز_افغانی #afghancomedy",
-      "published_at": "2026-11-16T14:32:38Z",
-      "duration": "PT28S",
-      "views": "1050",
-      "likes": null,
-      "comments": "0",
-      "transcript": "[transcript not available: \nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=eTEhnAoZiwE! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!]"
     }
   ]
 }
